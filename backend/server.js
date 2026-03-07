@@ -9,7 +9,14 @@ const app = express();
 
 connectDB();
 
-app.use(cors());
+app.use(cors({
+  origin: [
+    "https://git-scope-seven.vercel.app",
+    "https://git-scope-git-main-muralis-projects-53a36327.vercel.app",
+    "https://git-scope-crwe172bg-muralis-projects-53a36327.vercel.app",
+    "http://localhost:5173",
+  ],
+}));
 app.use(express.json());
 app.use("/api", githubRoutes);
 

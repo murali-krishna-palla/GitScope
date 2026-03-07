@@ -18,6 +18,15 @@
 
 ---
 
+## 🌐 Live Deployment
+
+| Service | URL |
+|---------|-----|
+| **Frontend (Vercel)** | [https://git-scope-seven.vercel.app](https://git-scope-seven.vercel.app) |
+| **Backend (Render)** | [https://gitscope-ga7h.onrender.com](https://gitscope-ga7h.onrender.com) |
+
+---
+
 ## ✨ Features
 
 | Feature | Description |
@@ -98,6 +107,8 @@ npm run dev
 
 The API will be running at `http://localhost:5000`
 
+> **Production API:** [https://gitscope-ga7h.onrender.com](https://gitscope-ga7h.onrender.com)
+
 ### 3. Set Up the Frontend
 
 ```bash
@@ -107,6 +118,8 @@ npm run dev
 ```
 
 The app will be running at `http://localhost:5173`
+
+> **Production App:** [https://git-scope-seven.vercel.app](https://git-scope-seven.vercel.app)
 
 ---
 
